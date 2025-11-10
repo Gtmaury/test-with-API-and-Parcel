@@ -1,0 +1,9 @@
+const $app=document.getElementById("app"),API="https://api.escuelajs.co/api/products?offset=0&limit=10",main=async()=>{let a=await fetch("https://api.escuelajs.co/api/products?offset=0&limit=10"),t=await a.json(),e=t?.map(a=>`
+      <article class="Card">
+      <img src="${a.images[0]}">
+      <h2>
+        ${a.title} <small>$${a.price}</small>
+      </h2>
+      </article>
+    `).join(""),i=document.createElement("section");i.classList.add("items"),i.innerHTML=e,$app.appendChild(i)};main();
+//# sourceMappingURL=parcel.ffa82c7d.js.map
